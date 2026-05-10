@@ -50,6 +50,61 @@ Ou importa o ficheiro `schema.sql` no phpMyAdmin.
 
 ### 2. Configuração
 
+Edita `config/database.php` com as credenciais da tua BD:
+
+```php
+define('DB_HOST', 'localhost');
+define('DB_NAME', 'taskflow_db');
+define('DB_USER', 'root');
+define('DB_PASS', '');  // Altera se necessário
+```
+
+### 3. Servidor Web
+
+- **XAMPP**: Coloca a pasta `taskflow` em `htdocs/`. Acede em `http://localhost/taskflow/public/`.
+- **Apache**: Aponta o DocumentRoot para `taskflow/public/`.
+- Certifica-te que `mod_rewrite` está activo.
+
+### 4. Permissões
+
+```bash
+chmod 755 taskflow/public/uploads/
+```
+
+---
+
+## Funcionalidades
+
+- ✅ Autenticação (login/registo)
+- ✅ CRUD de tarefas
+- ✅ Filtros por estado e urgência
+- ✅ Upload de ficheiros e gravação de áudio
+- ✅ Alertas inteligentes
+- ✅ Interface responsiva
+
+---
+
+## Tecnologias
+
+- **Backend**: PHP 8.1+ (sem frameworks)
+- **Frontend**: JavaScript vanilla + CSS puro
+- **BD**: MySQL/MariaDB
+- **Arquitetura**: MVC simples
+
+---
+
+## Desenvolvimento
+
+Para contribuir:
+
+1. Fork o repo
+2. Cria uma branch: `git checkout -b feature/nova-funcionalidade`
+3. Commita: `git commit -m 'Adiciona nova funcionalidade'`
+4. Push: `git push origin feature/nova-funcionalidade`
+5. Abre um Pull Request
+
+### 2. Configuração
+
 Edita `config/database.php`:
 
 ```php
